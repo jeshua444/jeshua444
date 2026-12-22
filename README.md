@@ -8,7 +8,7 @@ Construyo **microservicios y APIs de alta disponibilidad para el sector financie
 - 🧱 Arquitectura hexagonal, DDD, SOLID y patrones de diseño
 - 🚀 CI/CD, monitoreo de producción y guardias de incidentes 24/7
 - 🤝 Mentoría a desarrolladores junior (code reviews, pair programming)
-- 🌎 Español nativo · Inglés B2
+- 🌎 Español nativo · Inglés B1
 
 ---
 
